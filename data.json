@@ -22,6 +22,44 @@
   ],
   "sorteos": [
     {
+      "concurso": 3430,
+      "fecha": "2026-11-29",
+      "dia": "domingo",
+      "url": "https://www.quini-6-resultados.com.ar/quini6/sorteo-3430-del-dia-29-11-2026.htm",
+      "tradicional": [
+        22,
+        30,
+        33,
+        36,
+        37,
+        44
+      ],
+      "segunda": [
+        8,
+        14,
+        21,
+        22,
+        27,
+        31
+      ],
+      "revancha": [
+        0,
+        7,
+        8,
+        17,
+        38,
+        41
+      ],
+      "siempre_sale": [
+        3,
+        6,
+        8,
+        38,
+        39,
+        43
+      ]
+    },
+    {
       "concurso": 3429,
       "fecha": "2026-11-25",
       "dia": "miércoles",
@@ -3594,5 +3632,5 @@
       ]
     }
   ],
-  "actualizado_en_utc": "2026-11-26T21:49:55.076283+00:00"
+  "actualizado_en_utc": "2026-12-01T02:56:51.161284+00:00"
 }
