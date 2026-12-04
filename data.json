@@ -22,6 +22,44 @@
   ],
   "sorteos": [
     {
+      "concurso": 3431,
+      "fecha": "2026-12-02",
+      "dia": "miércoles",
+      "url": "https://www.quini-6-resultados.com.ar/quini6/sorteo-3431-del-dia-02-12-2026.htm",
+      "tradicional": [
+        7,
+        9,
+        11,
+        20,
+        21,
+        39
+      ],
+      "segunda": [
+        9,
+        17,
+        27,
+        30,
+        43,
+        45
+      ],
+      "revancha": [
+        14,
+        20,
+        28,
+        35,
+        40,
+        45
+      ],
+      "siempre_sale": [
+        3,
+        22,
+        39,
+        40,
+        41,
+        44
+      ]
+    },
+    {
       "concurso": 3430,
       "fecha": "2026-11-29",
       "dia": "domingo",
@@ -3632,5 +3670,5 @@
       ]
     }
   ],
-  "actualizado_en_utc": "2026-12-01T02:56:51.161284+00:00"
+  "actualizado_en_utc": "2026-12-04T08:06:00.736854+00:00"
 }
