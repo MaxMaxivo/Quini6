@@ -22,6 +22,44 @@
   ],
   "sorteos": [
     {
+      "concurso": 3433,
+      "fecha": "2026-12-09",
+      "dia": "miércoles",
+      "url": "https://www.quini-6-resultados.com.ar/quini6/sorteo-3433-del-dia-09-12-2026.htm",
+      "tradicional": [
+        5,
+        16,
+        31,
+        35,
+        38,
+        45
+      ],
+      "segunda": [
+        2,
+        13,
+        21,
+        23,
+        34,
+        45
+      ],
+      "revancha": [
+        7,
+        15,
+        21,
+        26,
+        33,
+        42
+      ],
+      "siempre_sale": [
+        0,
+        5,
+        8,
+        19,
+        24,
+        45
+      ]
+    },
+    {
       "concurso": 3432,
       "fecha": "2026-12-06",
       "dia": "domingo",
@@ -3708,5 +3746,5 @@
       ]
     }
   ],
-  "actualizado_en_utc": "2026-12-08T02:39:16.937989+00:00"
+  "actualizado_en_utc": "2026-12-11T06:04:01.711487+00:00"
 }
