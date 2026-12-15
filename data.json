@@ -22,6 +22,44 @@
   ],
   "sorteos": [
     {
+      "concurso": 3434,
+      "fecha": "2026-12-13",
+      "dia": "domingo",
+      "url": "https://www.quini-6-resultados.com.ar/quini6/sorteo-3434-del-dia-13-12-2026.htm",
+      "tradicional": [
+        8,
+        21,
+        23,
+        30,
+        31,
+        34
+      ],
+      "segunda": [
+        0,
+        4,
+        15,
+        20,
+        30,
+        43
+      ],
+      "revancha": [
+        3,
+        4,
+        19,
+        31,
+        35,
+        44
+      ],
+      "siempre_sale": [
+        10,
+        11,
+        17,
+        25,
+        39,
+        41
+      ]
+    },
+    {
       "concurso": 3433,
       "fecha": "2026-12-09",
       "dia": "miércoles",
@@ -3746,5 +3784,5 @@
       ]
     }
   ],
-  "actualizado_en_utc": "2026-12-11T06:04:01.711487+00:00"
+  "actualizado_en_utc": "2026-12-15T10:14:43.590581+00:00"
 }
